@@ -1,0 +1,1 @@
+This software is released under https://opensource.org/licenses/GPL-3.0
